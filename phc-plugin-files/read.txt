@@ -1,0 +1,8 @@
+Voor de advanced tool wordt hoofdzakelijk buildFunctionprofile.cpp gebruikt.
+Daarnaast wordt DBConnection gebruikt om verzamelde data in database te inserten.
+
+De overige bestanden werden door de basic tool gebruikt, maar zijn overbodig voor de advanced
+tool (ook al zijn hierin nog wel referenties te vinden naar deze bestanden.)
+
+Daarnaast bevat buildFunctionprofile nog een hoop code die gecomment of overbodig is, welke 
+eventueel later gebruikt kan worden voor extra functionaliteiten.
